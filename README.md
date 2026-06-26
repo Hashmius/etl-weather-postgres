@@ -77,7 +77,7 @@ etl-weather-postgres/
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/your-username/etl-weather-postgres.git
+git clone https://github.com/Hashmius/etl-weather-postgres.git
 cd etl-weather-postgres
 
 ```
